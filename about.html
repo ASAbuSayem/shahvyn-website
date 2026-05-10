@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About — SHAHVYN</title>
+  <meta name="description" content="The story of SHAHVYN. Born in Rajshahi. Made for Modern Men.">
+  <link rel="icon" type="image/png" href="images/logo-transparent.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Outfit:wght@200;300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <div class="page-transition" id="pageTransition"><img src="images/logo-transparent.png" alt=""></div>
+
+  <nav class="navbar" id="navbar">
+    <div class="topbar"><div class="container topbar-inner"><div class="topbar-left"><span>Free Delivery Across Bangladesh</span></div><div class="topbar-right"><a href="mailto:support@shahvyn.com">support@shahvyn.com</a></div></div></div>
+    <div class="container nav-inner">
+      <a href="index.html" class="nav-logo" onclick="event.preventDefault();navigateTo('index.html')"><img src="images/logo-transparent.png" alt="SHAHVYN"><span class="nav-logo-text">SHAHVYN</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html" class="nav-link" onclick="event.preventDefault();navigateTo('index.html')">Home</a></li>
+        <li><a href="shop.html" class="nav-link" onclick="event.preventDefault();navigateTo('shop.html')">Shop</a></li>
+        <li><a href="about.html" class="nav-link active">About</a></li>
+        <li><a href="contact.html" class="nav-link" onclick="event.preventDefault();navigateTo('contact.html')">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="nav-icon-btn theme-toggle" onclick="toggleTheme()"><span id="themeIcon"></span></button>
+        <button class="nav-icon-btn" onclick="openCart()"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg><span class="badge-dot" id="cartCount">0</span></button>
+        <button class="menu-toggle" onclick="toggleMobileNav()"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </nav>
+  <div class="mobile-nav" id="mobileNav"><a href="index.html">Home</a><a href="shop.html">Shop</a><a href="about.html" onclick="toggleMobileNav()">About</a><a href="contact.html">Contact</a></div>
+
+  <!-- ABOUT HERO -->
+  <section style="padding-top:calc(var(--nav-h) + 60px);padding-bottom:40px;text-align:center;">
+    <div class="container">
+      <span class="section-label anim-fade-up anim-d1" style="display:block;">Our Story</span>
+      <h1 class="section-title anim-fade-up anim-d2" style="font-size:clamp(2rem,4vw,3rem);">About SHAHVYN</h1>
+      <div class="section-divider anim-fade-up anim-d3"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT CONTENT -->
+  <section class="section" style="padding-top:20px;">
+    <div class="container">
+      <div class="about-grid reveal">
+        <div class="about-text">
+          <h3>Heritage Meets Street.</h3>
+          <p>SHAHVYN was born from the royal heritage of Rajshahi and the pulse of modern urban style. We believe every man deserves clothing that commands respect — whether it's a handcrafted Panjabi for Eid or premium denim for the streets.</p>
+          <p>Our mission is to build Bangladesh's most trusted premium men's fashion brand — one that bridges tradition and modernity, comfort and luxury, Rajshahi's soul and the global stage.</p>
+          <p>Every stitch carries intention. Every design tells a story. From our signature VARENSH Panjabi Collection inspired by the Varendra region to our STREET line built for urban warriors — SHAHVYN is elegance for the modern man.</p>
+          <p>The name SHAHVYN (শাহভিন) carries the weight of royalty — "Shah" meaning king — merged with a modern edge. Our SV crown monogram is a mark of authenticity, quality, and refined taste.</p>
+          <div class="about-stats">
+            <div class="stat-item" style="text-align:center"><div class="stat-num">4</div><div class="stat-label">Collections</div></div>
+            <div class="stat-item" style="text-align:center"><div class="stat-num">100%</div><div class="stat-label">Premium Fabric</div></div>
+            <div class="stat-item" style="text-align:center"><div class="stat-num">24/7</div><div class="stat-label">Support</div></div>
+          </div>
+        </div>
+        <div class="about-visual">
+          <div style="background:var(--bg-secondary);border:1px solid var(--border-color);text-align:center;padding:36px;">
+            <img src="images/logo-transparent.png" alt="SHAHVYN" style="width:130px;margin:0 auto 14px;filter:var(--logo-invert);">
+            <p style="font-family:var(--font-accent);font-size:1rem;color:var(--text-muted);font-style:italic;">শাহভিন — Elegance for the Modern Man</p>
+          </div>
+          <h4 style="font-size:0.68rem;letter-spacing:3px;text-transform:uppercase;color:var(--gold);margin-top:12px;font-weight:600;">Founded By</h4>
+          <div class="founder-card"><div class="founder-avatar">MH</div><div><div class="founder-name">Mohammad Hossain</div><div class="founder-role">Co-Founder & Creative Director</div></div></div>
+          <div class="founder-card"><div class="founder-avatar">MH</div><div><div class="founder-name">Mahmudul Hasan</div><div class="founder-role">Co-Founder & Operations Lead</div></div></div>
+          <div class="founder-card"><div class="founder-avatar">AS</div><div><div class="founder-name">Abu Sayem</div><div class="founder-role">Co-Founder & Brand Strategist</div></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LOOKBOOK -->
+  <div class="lookbook reveal">
+    <div class="lookbook-grid">
+      <div class="lookbook-item"><img src="images/panjabi-ivory.jpg" alt="" loading="lazy"><div class="lookbook-caption"><span>Ivory</span></div></div>
+      <div class="lookbook-item"><img src="images/panjabi-black.jpg" alt="" loading="lazy"><div class="lookbook-caption"><span>Noir</span></div></div>
+      <div class="lookbook-item"><img src="images/panjabi-maroon.jpg" alt="" loading="lazy"><div class="lookbook-caption"><span>Maroon</span></div></div>
+      <div class="lookbook-item"><img src="images/panjabi-green.jpg" alt="" loading="lazy"><div class="lookbook-caption"><span>Emerald</span></div></div>
+      <div class="lookbook-item"><img src="images/panjabi-navy.jpg" alt="" loading="lazy"><div class="lookbook-caption"><span>Navy</span></div></div>
+      <div class="lookbook-item"><img src="images/panjabi-grey.jpg" alt="" loading="lazy"><div class="lookbook-caption"><span>Steel</span></div></div>
+    </div>
+  </div>
+
+  <!-- CTA -->
+  <section class="cta-section">
+    <div class="cta-content">
+      <span class="section-label">Stay Connected</span>
+      <h2>Join the Royal Circle</h2>
+      <p>Be first to access new drops, exclusive offers, and limited-edition collections.</p>
+      <div class="email-form"><input type="email" placeholder="Enter your email" id="emailInput"><button onclick="subscribe()">Subscribe</button></div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand"><div class="footer-brand-logo"><img src="images/logo-transparent.png" alt=""><span>SHAHVYN</span></div><p>Premium men's fashion. Born in Rajshahi. শাহভিন</p>
+          <div class="social-links">
+            <a href="https://www.facebook.com/shahvyn" target="_blank" class="social-link"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a>
+            <a href="https://www.instagram.com/shahvyn" target="_blank" class="social-link"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12s.014 3.668.072 4.948c.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24s3.668-.014 4.948-.072c4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg></a>
+            <a href="https://www.youtube.com/@shahvyn" target="_blank" class="social-link"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a>
+          </div>
+        </div>
+        <div class="footer-col"><h4>Collections</h4><ul><li><a href="shop.html">SHAHVYN VARENSH</a></li><li><a href="shop.html">SHAHVYN ROYAL EID</a></li><li><a href="shop.html">SHAHVYN ELITE</a></li></ul></div>
+        <div class="footer-col"><h4>Company</h4><ul><li><a href="about.html">Our Story</a></li><li><a href="#">Careers</a></li></ul></div>
+        <div class="footer-col"><h4>Support</h4><ul><li><a href="#">Shipping Policy</a></li><li><a href="#">Size Guide</a></li><li><a href="contact.html">Contact Us</a></li></ul></div>
+      </div>
+      <div class="footer-bottom"><p>© 2026 SHAHVYN. All rights reserved.</p><div class="payment-methods"><span>bKash</span><span>Nagad</span><span>Visa</span><span>Mastercard</span><span>COD</span></div></div>
+    </div>
+  </footer>
+
+  <div class="cart-overlay" id="cartOverlay" onclick="closeCart()"></div>
+  <div class="cart-drawer" id="cartDrawer"><div class="cart-drawer-head"><h3>Your Bag</h3><button class="cart-close-btn" onclick="closeCart()">×</button></div><div class="cart-body" id="cartBody"><div class="cart-empty"><span class="cart-empty-icon">♛</span><p>Your bag is empty</p></div></div><div class="cart-drawer-foot" id="cartFoot" style="display:none;"><div class="cart-total-row"><span>Total</span><span id="cartTotal">৳0</span></div><button class="checkout-btn" onclick="checkout()">Proceed to Checkout</button></div></div>
+  <div class="modal-bg" id="quickViewModal" onclick="if(event.target===this)closeQuickView()"><div class="modal-box"><div class="modal-image"><img id="qvImg" src="" alt=""></div><div class="modal-detail"><button class="modal-close-btn" onclick="closeQuickView()">×</button><div class="product-cat" id="qvCat"></div><h2 class="modal-title" id="qvName"></h2><div class="modal-price-val" id="qvPrice"></div><p class="modal-desc" id="qvDesc"></p><p style="font-size:0.7rem;letter-spacing:2px;text-transform:uppercase;color:var(--text-secondary)">Select Size</p><div class="size-picker" id="qvSizes"></div><button class="btn btn-gold" style="width:100%;margin-top:14px;" onclick="addFromModal()"><span>Add to Bag — <span id="qvAddPrice"></span></span></button></div></div></div>
+  <div class="toast" id="toast"></div>
+  <a href="https://wa.me/8801XXXXXXXXX" target="_blank" class="wa-fab"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a>
+  <button class="scroll-top" id="scrollTop" onclick="scrollToTop()">↑</button>
+  <script src="js/app.js"></script>
+</body>
+</html>
